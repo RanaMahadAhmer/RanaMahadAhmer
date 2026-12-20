@@ -16,10 +16,10 @@ A specialized developer focused on high-efficiency automations, native mobile ap
 | Project | What it is | Runs on | Links |
 |---|---|---|---|
 | [**RingNet**](https://ring-net.ner-dev.com) | ML earthquake prediction + multi-hazard alerts | Android | — |
-| [**AccFam**](https://accfam.ner-dev.com) | Unified ERP, accounting, HR, mfg, inventory | Web | [Website](https://accfam.uk) |
-| [**Accfam Work**](https://accfam-work.ner-dev.com) | GPS field attendance, client inbox, web + native apps, multi-tenant | Web, Android, iOS, Windows, macOS | [Website](https://work.accfam.uk) · [Google Play](https://play.google.com/store/apps/details?id=com.ner_dev.accfam_work) · [Microsoft Store](https://apps.microsoft.com/detail/9nfwl1fkhw5k?hl=en-US&gl=PK) · [App Store](https://apps.apple.com/us/app/accfam-work/id6842140684) · [Coming to Mac]() |
-| [**LMS**](https://lms.ner-dev.com) | Paper tests, AI-read and teacher-released | Web | [Website](https://lms-skans.com) |
-| [**iSahulat**](https://i-sahulat.ner-dev.com) | Invoicing + FBR sales-tax integration | Web | [Website](https://i-sahulat.com) |
+| [**AccFam**](https://accfam.ner-dev.com) | Unified ERP, accounting, HR, mfg, inventory | Web | [accfam.uk](https://accfam.uk) |
+| [**Accfam Work**](https://accfam-work.ner-dev.com) | GPS field attendance, client inbox, web + native apps, multi-tenant | Web, Android, iOS, Windows, macOS | [work.accfam.uk](https://work.accfam.uk) · [Google Play](https://play.google.com/store/apps/details?id=com.ner_dev.accfam_work) · [Microsoft Store](https://apps.microsoft.com/detail/9nfwl1fkhw5k?hl=en-US&gl=PK) · [App Store](https://apps.apple.com/us/app/accfam-work/id6842140684) |
+| [**LMS**](https://lms.ner-dev.com) | Paper tests, AI-read and teacher-released | Web | [lms-skans.com](https://lms-skans.com) · [app.lms-skans.com](https://app.lms-skans.com) |
+| [**iSahulat**](https://i-sahulat.ner-dev.com) | Invoicing + FBR sales-tax integration | Web | [i-sahulat.com](https://i-sahulat.com) |
 
 ## Experience
 
