@@ -5,7 +5,7 @@ mirrors the NER-DEV portfolio in
 [RanaMahadAhmer/Portfolio](https://github.com/RanaMahadAhmer/Portfolio), which
 is the source of truth: `public/jsons/projects.json` (projects, their live
 links, store listings and stacks) and `public/jsons/data.json` (role,
-experience, skills, `now`, contact links).
+experience, skills, contact links).
 
 - This README is a brief, good-looking version of the portfolio, shown here
   and on the ner-dev Notion site (https://ner-dev.notion.site/ner-dev). Keep it
