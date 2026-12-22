@@ -1,0 +1,44 @@
+name: Clean up Notion sync runs
+
+on:
+  workflow_run:
+    # Must match the `name:` in main.yml exactly.
+    workflows: ['Sync README to Notion']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  delete-runs:
+    # Failed sync runs are kept so their logs can be read.
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Delete the sync run that triggered this
+        if: github.event_name == 'workflow_run'
+        env:
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: gh api --method DELETE "repos/$GH_REPO/actions/runs/$RUN_ID"
+
+      - name: Delete all successful sync runs (manual run)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          gh run list --workflow main.yml --status success --limit 500 \
+            --json databaseId --jq '.[].databaseId' |
+          while read -r id; do
+            gh api --method DELETE "repos/$GH_REPO/actions/runs/$id"
+          done
+
+      # A run can't delete itself while in progress, so remove the earlier ones.
+      - name: Delete previous runs of this cleanup workflow
+        run: |
+          gh run list --workflow cleanup.yml --status completed --limit 100 \
+            --json databaseId --jq '.[].databaseId' |
+          while read -r id; do
+            gh api --method DELETE "repos/$GH_REPO/actions/runs/$id" || true
+          done
